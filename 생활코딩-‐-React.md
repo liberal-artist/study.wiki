@@ -44,12 +44,24 @@ https://opentutorials.org/course/4900
 - `event.preventDefault()`: 디폴트 동작을 막음. 예시에서는 href 이동
 - `event.target.id`: event.target은 현재 event onClick이 명시된 a 이며 a의 id가 출력됨. 이 때 이 값은 문자열로 넘어감
 
+## state
+
 ```
 const [mode, setMode] = useState('WELCOME');
 ```
 
 - useState는 react의 기본 함수로, 인자를 초기값으로 가지고 컴포넌트 렌더링 시 사용되는 변수임
 - 이 때 useState의 리턴 값은 첫 번째가 (초기)값(위의 예시에서는 WELCOME), 두 번째가 값을 변경하는 함수임. 이를 통상적으로 변수명, set변수명이라 네이밍함 (바꿔도 관계없음)
+
+- state가 원시 변수(string, number, boolean)인 경우 setState로 설정하면 됨
+- state가 범 객체(object, array 등)인 경우 setState로 설정하기 어려우므로, 기존 객체를 복사한 후 값을 수정하고 이를 set하는 방법을 사용함
+
+```
+const newTopics = [...topics]; // ...변수 하면 기존 변수를 복사함
+newTopics.push(newTopic);
+setTopics(newTopics);
+```
+
 
 ## 렌더링
 
