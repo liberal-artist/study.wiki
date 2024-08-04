@@ -1,2 +1,30 @@
 https://opentutorials.org/course/4900
 
+# 환경 구성
+
+- nodejs v20.16.0 설치
+- npx create-react-app $디렉터리
+- npm start 시 앱 구동
+
+# 초기 코드 분석
+
+- `public/index.html`: id를 지정하여 화면에 출력할 수 있음
+
+- `src/index.js`: react 앱의 엔트리포인트
+  - `<App />`: 앱 구동의 전체 코드
+    - `import App from './App';`: 앱 코드가 현재 디렉터리의 App(App.js) 파일에서 비롯됨
+  - `const root = ReactDOM.createRoot(document.getElementById('root'));`: id를 root로 하여 렌더링할 것
+
+- `index.css`: index.js의 스타일 지정
+
+- `App.js`
+  - 페이지 소스의 전체 코드 리턴
+    - `import './App.css';`: 앱의 스타일인 css 값이 App.css 파일에 기록됨
+
+- `App.css`: App.js의 스타일 지정
+
+# 배포
+
+- `npm run build`: 배포용 파일 생성
+- `build/`: 빌드용 파일. 용량 등 최적화
+- `npx serve -s build`: build 디렉터리의 index.html을 네트워크로 배포함
