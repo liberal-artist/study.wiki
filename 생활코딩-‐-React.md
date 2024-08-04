@@ -48,5 +48,5 @@ https://opentutorials.org/course/4900
 const [mode, setMode] = useState('WELCOME');
 ```
 
-- useState는 react의 기본 함수로, 인자를 초기값으로 가지고 페이지의 렌더링 시 사용되는 변수임
+- useState는 react의 기본 함수로, 인자를 초기값으로 가지고 컴포넌트 렌더링 시 사용되는 변수임
 - 이 때 useState의 리턴 값은 첫 번째가 (초기)값(위의 예시에서는 WELCOME), 두 번째가 값을 변경하는 함수임. 이를 통상적으로 변수명, set변수명이라 네이밍함 (바꿔도 관계없음)
