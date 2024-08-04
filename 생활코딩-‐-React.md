@@ -57,6 +57,7 @@ const [mode, setMode] = useState('WELCOME');
 - state가 범 객체(object, array 등)인 경우 setState로 설정하기 어려우므로, 기존 객체를 복사한 후 값을 수정하고 이를 set하는 방법을 사용함
 
 ```
+const newTopic = {id: nextId, title: _title, body: _body};
 const newTopics = [...topics]; // ...변수 하면 기존 변수를 복사함
 newTopics.push(newTopic);
 setTopics(newTopics);
