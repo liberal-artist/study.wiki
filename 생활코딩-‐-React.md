@@ -29,6 +29,8 @@ https://opentutorials.org/course/4900
 - `build/`: 빌드용 파일. 용량 등 최적화
 - `npx serve -s build`: build 디렉터리의 index.html을 네트워크로 배포함
 
+# React 각종 구성요소 분석
+
 - component: 웹 프론트 코드를 모듈화함
 - prop: component의 속성 값
 
