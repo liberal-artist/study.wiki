@@ -29,6 +29,15 @@ https://opentutorials.org/course/4900
 - `build/`: 빌드용 파일. 용량 등 최적화
 - `npx serve -s build`: build 디렉터리의 index.html을 네트워크로 배포함
 
-# 컴포넌트
+- component: 웹 프론트 코드를 모듈화함
+- prop: component의 속성 값
 
-웹 프론트 코드를 모듈화함
+```
+<a id={topic.id} href={'/read/'+topic.id} onClick={(event) => {
+  event.preventDefault();
+  props.onChangeMode(event.target.id);
+}}>{topic.title}</a>
+```
+- onClick의 event는 클릭 시 동작
+- `event.preventDefault()`: 디폴트 동작을 막음. 예시에서는 href 이동
+- `event.target.id`: event.target은 현재 event onClick이 명시된 a 이며 a의 id가 출력됨
