@@ -28,3 +28,7 @@ https://opentutorials.org/course/4900
 - `npm run build`: 배포용 파일 생성
 - `build/`: 빌드용 파일. 용량 등 최적화
 - `npx serve -s build`: build 디렉터리의 index.html을 네트워크로 배포함
+
+# 컴포넌트
+
+웹 프론트 코드를 모듈화함
