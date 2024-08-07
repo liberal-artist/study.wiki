@@ -1,12 +1,4 @@
-https://opentutorials.org/course/4900
-
-# 환경 구성
-
-- nodejs v20.16.0 설치
-- npx create-react-app $디렉터리
-- npm start 시 앱 구동
-
-# 초기 코드 분석
+# react-create-app 초기 코드 분석
 
 - `public/index.html`: id를 지정하여 화면에 출력할 수 있음
 
@@ -23,16 +15,21 @@ https://opentutorials.org/course/4900
 
 - `App.css`: App.js의 스타일 지정
 
-# 배포
+# react 앱 배포
 
 - `npm run build`: 배포용 파일 생성
 - `build/`: 빌드용 파일. 용량 등 최적화
 - `npx serve -s build`: build 디렉터리의 index.html을 네트워크로 배포함
 
-# React 각종 구성요소 분석
+# 각종 구성요소 분석
 
-- component: 웹 프론트 코드를 모듈화함
-- prop: component의 속성 값
+## component
+
+웹 프론트 코드를 모듈화함
+
+## prop
+
+component의 속성 값
 
 ```
 <a id={topic.id} href={'/read/'+topic.id} onClick={(event) => {
@@ -62,7 +59,6 @@ const newTopics = [...topics]; // ...변수 하면 기존 변수를 복사함
 newTopics.push(newTopic);
 setTopics(newTopics);
 ```
-
 
 ## 렌더링
 
