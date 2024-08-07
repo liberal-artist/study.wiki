@@ -1,3 +1,28 @@
+# What is React
+
+## Single Page Application
+
+리액트는 싱글 페이지 어플리케이션을 생성하는 웹 프론트엔드 프레임워크이다.
+
+전통적인 프론트엔드는 각 페이지의 html 코드가 구분되어있어 페이지를 로드(렌더링) 할 때마다 새로고침이 필요하다 -> 멀티 페이지 어플리케이션
+
+리액트는 싱글 페이지 어플리케이션으로 하나의 페이지로 구성되며 필요한 부분만 그때그때 동적으로 렌더링하므로 새로고침이 필요 없다
+
+## Frontend Framework
+
+백엔드(DB)의 json 데이터를 읽어 웹 브라우저가 지원하는 DOM(Document Object Model) 형태로 제공하는 템플릿 엔진
+
+리액트, 뷰, 앵글러 등
+
+### Webpack
+
+모듈 번들러. 웹앱 코드를 배포하기 위해 필요한 모듈을 묶어서 번들로 변환하여 배포를 편리하게 해줌
+`npm run build` 를 실행하면 웹팩이 빌드 결과물을 번들로 생성해주고(build 디렉터리) 이를 serve 하면 웹 서버가 배포함
+
+#### Hot Module Replacement (Hot Reloading)
+
+`npm start`와 같이 개발 모드로 배포하고 코드를 수정하면 즉시 변경된 부분만 재빌드하여 배포
+
 # react-create-app 초기 코드 분석
 
 - `public/index.html`: id를 지정하여 화면에 출력할 수 있음
