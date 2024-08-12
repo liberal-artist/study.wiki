@@ -90,3 +90,6 @@ setTopics(newTopics);
 - state의 값이 변경되면 state를 보유한 component가 다시 렌더링됨
   - 이 때 가상화 DOM을 사용해서 필요한 부분만 렌더링하여 자원 소모를 줄임
 - useEffect는 재랜더링 시 호출될 기능을 작성할 수 있음
+
+# MUI
+
