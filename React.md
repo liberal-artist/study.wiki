@@ -33,6 +33,25 @@
 
 ![image](https://github.com/user-attachments/assets/2ee48358-57c4-456e-9e79-4394a43c6274)
 
+#### Physical DOM
+
+DOM 트리에 document가 이해할 수 있는 DOM 객체를 추가
+
+#### Virtual DOM
+
+document가 이해할 수 없는 객체이므로 렌더링이 필요함
+
+리액트는 react-dom 렌더러가 렌더링
+
+렌더링된 가상 DOM 객체가 붙을 물리 DOM 객체가 필요한데 이게 id=root인 div
+
+![image](https://github.com/user-attachments/assets/36b23482-21d6-4e3b-93bc-3a39fe33ed55)
+
+### JSX (Javascript + XML)
+
+React.createElement를 호출할 필요 없이 html 형태로 사용할 수 있음
+
+단, 표현식으로만 작성해야 하고 실행문이면 안됨 (if, for, 함수 등)
 
 # react-create-app 초기 코드 분석
 
