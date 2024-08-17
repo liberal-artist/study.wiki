@@ -23,6 +23,8 @@
 
 `npm start`와 같이 개발 모드로 배포하고 코드를 수정하면 즉시 변경된 부분만 재빌드하여 배포
 
+![image](https://github.com/user-attachments/assets/2612e42d-4d63-4d63-a686-6cc43acb7b90)
+
 # react-create-app 초기 코드 분석
 
 - `public/index.html`: id를 지정하여 화면에 출력할 수 있음
