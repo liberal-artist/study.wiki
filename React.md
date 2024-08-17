@@ -23,7 +23,16 @@
 
 `npm start`와 같이 개발 모드로 배포하고 코드를 수정하면 즉시 변경된 부분만 재빌드하여 배포
 
+### react, react-dom
+
 ![image](https://github.com/user-attachments/assets/2612e42d-4d63-4d63-a686-6cc43acb7b90)
+
+### DOM(Document Object Model)
+
+![image](https://github.com/user-attachments/assets/27f5ecbd-fd11-4118-9d99-c0db407cb0c0)
+
+![image](https://github.com/user-attachments/assets/2ee48358-57c4-456e-9e79-4394a43c6274)
+
 
 # react-create-app 초기 코드 분석
 
